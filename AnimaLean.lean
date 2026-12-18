@@ -1,8 +1,17 @@
 import AnimaLean.ForMathlib.AlgebraicTopology.Anima
+import AnimaLean.ForMathlib.AlgebraicTopology.SimplexCategory.Basic
 import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialCategory.Basic
 import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialCategory.KanComplex
 import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialCategory.LocallyKan
 import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialNerve
 import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialNerve.Adjunction
 import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialNerve.HollowCube
+import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialNerve.HornPath
+import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialNerve.HornPathIso
 import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialNerve.PathCategory
+import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialNerve.PinchedHom
+import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialNerve.Quasicategory
+import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialNerve.StdSimplex
+import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic
+import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialSet.Horn
+import AnimaLean.ForMathlib.AlgebraicTopology.SimplicialSet.PinchedHom
